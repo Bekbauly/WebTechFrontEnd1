@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My First Webpage</title>
+</head>
+<body>
+  
+  <!-- Step 1 -->
+  <h1>Bekbauly Galymzhan</h1> 
+  <h2>Web Technologies Frontend</h2>
+  <h3>I am 18 years old. I am from Kazakhstan</h3>
+
+  <p>
+    I am a student of group SE-2419
+  </p>
+  <hr>
+
+  <!-- Step 2 -->
+  <h3>My Hobbies</h3>
+  <ol>
+    <li>Walking outside</li>
+    <li>Pull-ups</li>
+    <li>Watching YouTube</li>
+  </ol>
+
+  <h3>My Favorite Websites</h3>
+  <ul>
+    <li><a href="https://www.youtube.com/" target="_blank">YouTube</a></li>
+    <li><a href="https://www.tiktok.com/" target="_blank">TikTok</a></li>
+    <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
+  </ul>
+  <hr>
+
+  <!-- Step 3 -->
+  <h3>My Photo</h3>
+  <img src="Astana-kazakhstan.JPG" alt="My photo" width="300">
+
+  <h3>Useful Links</h3>
+  <a href="https://www.youtube.com/" target="_blank">YouTube</a><br>
+  <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+  <hr>
+
+  <!-- Step 4 -->
+  <h3>My Button</h3>
+  <button>Click Me</button>
+  <hr>
+
+  <!-- Step 5 -->
+  <h3>My Weekly Class Schedule</h3>
+  <table border="1" cellpadding="8" cellspacing="0" width="100%">
+    <tr>
+      <th>Subject</th>
+      <th>Day</th>
+      <th>Time</th>
+    </tr>
+
+    <!-- Monday -->
+    <tr>
+      <td colspan="3" style="background-color: #ddd; font-weight: bold; text-align: center;">
+        Monday
+      </td>
+    </tr>
+    <tr>
+      <td>WEB Technologies 1</td>
+      <td>Monday</td>
+      <td>14:00 - 15:50</td>
+    </tr>
+    <tr>
+      <td>Analytic methods in Computer Science</td>
+      <td>Monday</td>
+      <td>16:00 - 17:50</td>
+    </tr>
+    <tr>
+      <td>Design and Analysis of Algorithms</td>
+      <td>Monday</td>
+      <td>18:00 - 19:50</td>
+    </tr>
+
+    <!-- Tuesday -->
+    <tr>
+      <td colspan="3" style="background-color: #ddd; font-weight: bold; text-align: center;">
+        Tuesday
+      </td>
+    </tr>
+    <tr>
+      <td>Russian Language 1</td>
+      <td>Tuesday</td>
+      <td>16:00 - 17:50</td>
+    </tr>
+
+    <!-- Wednesday -->
+    <tr>
+      <td colspan="3" style="background-color: #ddd; font-weight: bold; text-align: center;">
+        Wednesday
+      </td>
+    </tr>
+    <tr>
+      <td>Software Design Patterns</td>
+      <td>Wednesday</td>
+      <td>12:00 - 13:55</td>
+    </tr>
+    <tr>
+      <td>WEB Technologies 1 (Front End)</td>
+      <td>Wednesday</td>
+      <td>15:00 - 15:50</td>
+    </tr>
+    <tr>
+      <td>Software Design Patterns</td>
+      <td>Wednesday</td>
+      <td>16:00 - 17:50</td>
+    </tr>
+    <tr>
+      <td>Analytic methods in Computer Science / Design and Analysis of Algorithms</td>
+      <td>Wednesday</td>
+      <td>18:00 - 19:50</td>
+    </tr>
+
+    <!-- Thursday -->
+    <tr>
+      <td colspan="3" style="background-color: #ddd; font-weight: bold; text-align: center;">
+        Thursday
+      </td>
+    </tr>
+    <tr>
+      <td>Introduction to Finance</td>
+      <td>Thursday</td>
+      <td>18:00 - 19:50</td>
+    </tr>
+
+    <!-- Friday -->
+    <tr>
+      <td colspan="3" style="background-color: #ddd; font-weight: bold; text-align: center;">
+        Friday
+      </td>
+    </tr>
+    <tr>
+      <td>Analytic methods in Computer Science / Design and Analysis of Algorithms</td>
+      <td>Friday</td>
+      <td>14:00 - 14:50</td>
+    </tr>
+    <tr>
+      <td>Introduction to Finance</td>
+      <td>Friday</td>
+      <td>18:00 - 18:50</td>
+    </tr>
+    <tr>
+      <td>Software Design Patterns</td>
+      <td>Friday</td>
+      <td>19:00 - 19:50</td>
+    </tr>
+  </table>
+  <hr>
+
+  <!-- Step 6 -->
+  <h3>Two-Column Layout</h3>
+  <table border="1" width="100%">
+    <tr>
+      <!-- Left -->
+      <td width="25%" valign="top" style="background-color:#f0f0f0;">
+        <h3>Menu</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About Me</a></li>
+          <li><a href="#">My Hobbies</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </td>
+
+      <!-- Right -->
+      <td width="75%" valign="top">
+        <h2>Welcome!</h2>
+        <p>This is the main content area of my webpage. Here I will write about my hobbies and studies.</p>
+      </td>
+    </tr>
+  </table>
+  <hr>
+
+  <!-- Step 7 -->
+  <h3>My Mood Today</h3>
+  <p>Today I feel like 😊🔥💻</p>
+  <hr>
+
+  <!-- Step 8 -->
+  <h3>Contact Me</h3>
+  <form>
+    <label>Name:</label><br>
+    <input type="text" name="name"><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email"><br><br>
+
+    <label>Favorite Color:</label><br>
+    <input type="color" name="color"><br><br>
+
+    <input type="submit" value="Send">
+  </form>
+
+</body>
+</html>
